@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Online Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 40px auto;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        label {
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        select {
+            padding: 8px;
+            font-size: 1em;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        button {
+            padding: 10px;
+            font-size: 1em;
+            width: 150px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Online Quiz</h1>
+    <form method="post" action="NewServlet">
+        <!-- User Info -->
+        <label for="name1">Full Name:</label>
+        <input type="text" id="name1" name="name1" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="name">Username:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required />
+
+        <hr />
+
+        <!-- Quiz Questions -->
+        <label for="q1">1. What is the largest planet in our solar system?</label>
+        <select id="q1" name="q1" required>
+            <option value="">--Select--</option>
+            <option value="Jupiter">Jupiter</option>
+            <option value="Saturn">Saturn</option>
+            <option value="Earth">Earth</option>
+            <option value="Mars">Mars</option>
+        </select>
+
+        <label for="q2">2. Who wrote the play "Romeo and Juliet"?</label>
+        <select id="q2" name="q2" required>
+            <option value="">--Select--</option>
+            <option value="William Shakespeare">William Shakespeare</option>
+            <option value="Charles Dickens">Charles Dickens</option>
+            <option value="Mark Twain">Mark Twain</option>
+            <option value="Jane Austen">Jane Austen</option>
+        </select>
+
+        <label for="q3">3. What is the capital city of Japan?</label>
+        <select id="q3" name="q3" required>
+            <option value="">--Select--</option>
+            <option value="Tokyo">Tokyo</option>
+            <option value="Kyoto">Kyoto</option>
+            <option value="Osaka">Osaka</option>
+            <option value="Hiroshima">Hiroshima</option>
+        </select>
+
+        <label for="q4">4. In which year did the first man land on the moon?</label>
+        <select id="q4" name="q4" required>
+            <option value="">--Select--</option>
+            <option value="1969">1969</option>
+            <option value="1959">1959</option>
+            <option value="1979">1979</option>
+            <option value="1989">1989</option>
+        </select>
+
+        <button type="submit">Submit Quiz</button>
+    </form>
+</body>
+</html>
